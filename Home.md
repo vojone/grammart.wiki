@@ -11,3 +11,21 @@ Application is written in (clientside) JS, so no difficult installation of any d
 You may also have JS blocked, but unfortunately it is not possible to run the app with blocked JS in your browser, so you need to unblock it.
 
 If you want to develop the app, you will additionaly need `python`, `npm` and [tree-sitter](https://tree-sitter.github.io/tree-sitter/) to be installed on your device, but it depends what changes you want to do.
+
+## Project structure
+
+The project consists of the following components:
+
+* Grammar of GCFG
+* Code-editor
+  - Highlighter
+  - Linter
+  - Logger
+  - Code-editor UI
+* Compiler
+* Interpreter
+* UI
+
+
+
+
