@@ -1,8 +1,13 @@
-# GrammArt context free graphics language (GCFG)
+GrammArt is tool for creating context free graphics using user-defined grammars in GrammArt context free graphics language (GCFG). To learn more about this language, use navigation side panel on the right side. 
 
-The langauage is highly inspired by languages use by other tools for creating context free graphics (especially [CInk2](https://cink.applegrew.com/art.html)).
+Application is written in (clientside) JS, so no difficult installation of dependecies is necessary for basic usage. On one of these browsers:
 
-The core principle of the language is that you always start in some context with specific properties (such as position, rotation and color). By creating a rule definition you can directly draw something (various types of squares/circles) or make reference to another context with another properties. What's the fun? You can do recursion by referencing the rule in its nested context.
+* Firefox
 
+* Google Chrome
 
-More info TBD
+* Microsoft Edge
+
+You may also have JS blocked, but unfortunately it is not possible to run the app with blocked JS in your browser.
+
+If you want to develop, you will need `python`, `npm` and [tree-sitter](https://tree-sitter.github.io/tree-sitter/) to be installed on your device.
